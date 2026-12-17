@@ -1,6 +1,6 @@
 ![Luís Felipe Carneiro · Full-stack Developer · 07Dev](cover.png)
 
-[Português](README.md) · **English** &nbsp; / &nbsp; [07Dev](https://07devpagerp.com.br) · [NexoLumi CRM](https://nexolumicrm.app.br) · [LinkedIn](https://www.linkedin.com/in/luisfecarneiro-dev)
+[Português](README.md) · **English** &nbsp; / &nbsp; [**Product gallery**](GALLERY.en.md) · [07Dev](https://07devpagerp.com.br) · [NexoLumi CRM](https://nexolumicrm.app.br) · [LinkedIn](https://www.linkedin.com/in/luisfecarneiro-dev)
 
 I’m Luís, a full-stack developer based in Minas Gerais, Brazil. I founded **07Dev** and built **NexoLumi CRM**. I work directly with the people using my software, from mapping their workflow to supporting it after launch.
 
